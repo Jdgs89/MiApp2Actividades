@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="teal_primary">#FF00E5C7</color>
+    <color name="violet_accent">#FF6C63FF</color>
+    <color name="dark_background">#FF0A1628</color>
+    <color name="dark_surface">#FF1A2844</color>
+    <color name="on_dark">#FFE0E6ED</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">2 Actividades</string>
+
+    <!-- Actividad 1 -->
+    <string name="badge_actividad_uno">ACTIVIDAD 1</string>
+    <string name="titulo_bienvenida">¡Bienvenido a\nla App!</string>
+    <string name="subtitulo_bienvenida">Ingresa tu nombre y navega entre\nlas dos actividades</string>
+    <string name="label_nombre">Tu nombre</string>
+    <string name="placeholder_nombre">Ej: María, Carlos…</string>
+    <string name="btn_ir_actividad_dos">Ir a Actividad 2 →</string>
+    <string name="hint_nombre_opcional">Si dejas el campo vacío, se usará "Visitante"</string>
+
+    <!-- Actividad 2 -->
+    <string name="badge_actividad_dos">ACTIVIDAD 2</string>
+    <string name="saludo_personalizado">¡Hola,\n%1$s!</string>
+    <string name="mensaje_actividad_dos">Llegaste a la segunda actividad.\nEl dato fue enviado con Intent.</string>
+    <string name="btn_regresar">Regresar a Actividad 1</string>
+
+    <!-- Tarjeta informativa -->
+    <string name="info_concepto">CONCEPTO</string>
+    <string name="info_concepto_valor">Múltiples Activities</string>
+    <string name="info_comunicacion">COMUNICACIÓN</string>
+    <string name="info_comunicacion_valor">Intent con extras</string>
+    <string name="info_dato_recibido">DATO RECIBIDO</string>
+</resources>
